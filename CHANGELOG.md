@@ -1,5 +1,23 @@
 # Changelog
 
+## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v5.2.0...v6.0.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#283](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/283)) ([686587b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/686587bb502dc3316e4b8af3dbd130791abaecc6)), closes [#282](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/282)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#285](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/285)) ([b64696e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/b64696e16335086d6d1772bb905f0561439c893e))
+* **deps:** update dependency globals to v17.15.0 ([#287](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/287)) ([eaa5807](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/eaa580710db1360f6049d8c56c48ef8dac428f51))
+* **deps:** update dependency playwright to v1.65.2 ([#286](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/286)) ([ce65fbd](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/ce65fbd27532b6cb7c79b5b6cfabfce089c2a58f))
+
 ## [5.2.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v5.1.0...v5.2.0) (2026-12-02)
 
 
