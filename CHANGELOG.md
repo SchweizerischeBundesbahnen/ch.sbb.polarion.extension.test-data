@@ -1,5 +1,27 @@
 # Changelog
 
+## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v5.2.0...v6.0.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#283](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/283)) ([686587b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/686587bb502dc3316e4b8af3dbd130791abaecc6)), closes [#282](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/282)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#289](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/289)) ([5f50bf4](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/5f50bf4f76aa62f8e94539a9d4ddc19b4bf41df2))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#285](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/285)) ([b64696e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/b64696e16335086d6d1772bb905f0561439c893e))
+* **deps:** update dependency eslint-plugin-jsx-a11y-x to v0.2.1 ([#290](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/290)) ([4238071](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/4238071cd960462fc3e6c250ae126bd773dd2cce))
+* **deps:** update dependency globals to v17.15.0 ([#287](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/287)) ([eaa5807](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/eaa580710db1360f6049d8c56c48ef8dac428f51))
+* **deps:** update dependency playwright to v1.65.2 ([#286](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/286)) ([ce65fbd](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/ce65fbd27532b6cb7c79b5b6cfabfce089c2a58f))
+* **deps:** update dependency prettier to v3.10.2 ([#291](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/291)) ([671ac64](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/671ac64280c7f076693b8ebd35afd99460e871ee))
+* **deps:** update dependency vite to v8.4.1 ([#288](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/288)) ([2dbef6b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/2dbef6b5ba454e1c1f35c486eeb8c03f1060f843))
+
 ## [5.2.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v5.1.0...v5.2.0) (2026-12-02)
 
 
