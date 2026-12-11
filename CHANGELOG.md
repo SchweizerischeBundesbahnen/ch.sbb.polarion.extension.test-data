@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v6.0.0...v6.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#296](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/296)) ([fc52c99](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/fc52c9958a40b4f75de88fbeaafef25ea77575c3))
+* update generic to 17.0.4 ([#294](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/issues/294)) ([e5e5925](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/commit/e5e5925d6f9fac52a083510e70aaf36d46f90fb0))
+
 ## [6.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.test-data/compare/v5.2.0...v6.0.0) (2026-12-07)
 
 
